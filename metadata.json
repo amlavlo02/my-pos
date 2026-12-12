@@ -1,0 +1,6 @@
+{
+  "name": "Alpha POS Business Suite",
+  "description": "Production-ready retail and distribution Point of Sale, inventory, DO-DI/TO-TI logistics, staff attendance, accounting, and reporting platform.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
